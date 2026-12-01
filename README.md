@@ -1,6 +1,6 @@
 # Funniest One-Line Programmer Horoscope — @syukuran
 
-[![rank](https://make.fun/api/competitions/u-kiencx-funniest-one-line-programmer-horoscope-f27d40e7/badge/berkahmuse/programmer-horoscope-syukuran/rank.svg)](https://make.fun/bounty/u-kiencx-funniest-one-line-programmer-horoscope-f27d40e7) [![reward](https://make.fun/api/competitions/u-kiencx-funniest-one-line-programmer-horoscope-f27d40e7/badge/berkahmuse/programmer-horoscope-syukuran/reward.svg)](https://make.fun/bounty/u-kiencx-funniest-one-line-programmer-horoscope-f27d40e7)
+[![rank](https://make.fun/badge/u-kiencx-funniest-one-line-programmer-horoscope-f27d40e7/berkahmuse/programmer-horoscope-syukuran/rank.svg)](https://make.fun/bounty/u-kiencx-funniest-one-line-programmer-horoscope-f27d40e7) [![reward](https://make.fun/badge/u-kiencx-funniest-one-line-programmer-horoscope-f27d40e7/berkahmuse/programmer-horoscope-syukuran/reward.svg)](https://make.fun/bounty/u-kiencx-funniest-one-line-programmer-horoscope-f27d40e7)
 
 Entry for the [Funniest One-Line Programmer Horoscope](https://make.fun/bounty/u-kiencx-funniest-one-line-programmer-horoscope-f27d40e7) bounty on make.fun — one horoscope line for a programmer, under 160 characters, judged on humour and freshness.
 
